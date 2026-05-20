@@ -1,0 +1,7 @@
+interface:
+  display_name: "Japan Corp Tax Accounting"
+  short_description: "Japanese corporate tax, accounting, and reconciliation support."
+  default_prompt: "Use $japan-corp-tax-accounting to organize Japanese corporate bookkeeping, tax issues, and tax-accountant handoff materials."
+
+policy:
+  allow_implicit_invocation: true
